@@ -14,3 +14,6 @@
 .source-note a,.settings-card a{color:#c7b2ff;text-decoration:underline;text-underline-offset:2px;}
 @media(max-width:850px){.discover-form{flex-wrap:wrap}.discover-provider{flex:1 1 160px}.discover-form .field-search{flex:2 1 230px}}
 @media(max-width:600px){.discover-provider{width:100%;flex:auto;min-height:44px}.discover-form .field-search{flex:auto;min-width:0;width:100%}}
+
+/* Firebase sync panel */
+.cloud-login{display:flex;flex-wrap:wrap;gap:10px}.cloud-login input{flex:1 1 180px;min-width:0;background:#11111a;color:#fff;border:1px solid #4b405d;border-radius:10px;padding:12px;font-size:12px}.cloud-section{grid-column:1/-1}.cloud-section .settings-actions{gap:10px}.cloud-error{color:#ffb6b6;background:#3b2229;border:1px solid #6f3d46;border-radius:8px;padding:10px;font-size:12px;margin-bottom:12px}.cloud-section code{color:#cbb6ff} 
